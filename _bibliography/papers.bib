@@ -1,6 +1,34 @@
 ---
 ---
 
+@article{kamel2026gated,
+  title={Gated Transformer World Models for Model-Based Reinforcement Learning},
+  author={Kamel, Zina and Lee, Tabitha Edith and Berseth, Glen and Lin, Hsiu-Chin and Meger, David},
+  year={2026},
+  abstract={Model-based reinforcement learning has emerged as a promising approach for training sample-efficient policies by learning compact latent dynamics models that simulate, plan, and act through imagination. Recent work has shown that transformer-based world models outperform recurrent architectures due to their ability to capture long-range temporal dependencies. However, standard self-attention mechanisms apply the attention score uniformly across all dimensions of the token's representation, lacking an explicit mechanism to regulate information flow across dimensions. We introduce a gating mechanism for transformer-based world models that implements a feature-wise modulation mechanism within the attention computation. The gating module adaptively scales dimensions in a data-dependent way, enabling the model to selectively control contextual information. Our gating mechanism achieves greater sample-efficient policy learning through normalized mean performance improvements for the Atari 100k benchmark when applied to the STORM and TWISTER transformer world models.},
+  journal={Accepted to the Workshop on World Models in Physical AI at the Fortieth Annual Conference on Neural Information Processing Systems (WM-PAI@NeurIPS 2026)},
+  url={https://openreview.net/forum?id=OodJDUI1Sc},
+  html={https://openreview.net/forum?id=OodJDUI1Sc},
+  pdf={https://openreview.net/pdf?id=OodJDUI1Sc},
+  website={https://neurips.cc/virtual/2026/175853},
+  poster={https://drive.google.com/file/d/1Xi6849w7vdycFEFKyIp8TQSo9HozMjK3/view?usp=sharing},
+  preview={gated-transformer-world-models-preview.png},
+}
+
+@article{lee2026aligningneurips,
+  title={Aligning Few-Step Generative Model via Amortizing Sample-Based Variational Inference},
+  author={Lee*, Jaewoo and Kang*, Hyeongyu and Kim, Dohyun and Sim, Kyuil and Shin, Woocheol and Kim, Minsu and Yun, Taeyoung and Lee, Jeongjae and Choi, Sanghyeok and Lee, Tabitha Edith and Ye, Jong Chul and Park, Jinkyoo},
+  annotation={*Equal contribution.},
+  year={2026},
+  abstract={Aligning a few-step generative model is challenging, since existing alignment frameworks typically rely on restrictive assumptions: a tractable likelihood, a specific ODE/SDE solver, or a particular model family. We introduce FAV, Few-step Generative Models Alignment via Sample-based Variational Inference, a general alignment framework that requires only sample access to the generator and the reference distribution. We cast alignment as sampling from a reward-tilted distribution anchored to a reference distribution. We leverage Stein Variational Gradient Descent as a sample-based variational inference scheme and amortize its particle updates into the parameters of the generator via fixed-point regression. We evaluate FAV on two domains: reinforcement learning and image generator alignment. On generative policy alignment for reinforcement learning, FAV outperforms prevailing policy extraction baselines across 56 offline and 30 offline-to-online RL tasks. For image generator alignment, FAV fine-tunes diverse few-step backbones, including GAN, drifting model, consistency models, and flow maps, scaling from ImageNet-256 to 1024x1024 text-to-image synthesis.},
+  journal={Accepted to the Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026)},
+  url={https://openreview.net/forum?id=3Hk7OwZj3Y},
+  html={https://openreview.net/forum?id=3Hk7OwZj3Y},
+  pdf={https://openreview.net/pdf?id=3Hk7OwZj3Y},
+  website={https://neurips.cc/virtual/2026/poster/155747},
+  preview={fav-aligning-generative-models-neurips-preview.png},
+}
+
 @article{lee2026curate,
   title={CURATE: Automatic Curriculum Learning for Reinforcement Learning Agents through Competence-Based Curriculum Policy Search in Structured Task Spaces},
   author={Lee, Tabitha Edith and Ke*, Nan Rosemary and Patil*, Sarvesh and Dahmani, Annya and Yiu, Eunice and Saleh, Esra'a and Gopnik, Alison and Kroemer, Oliver and Berseth, Glen},
@@ -31,7 +59,7 @@
   preview={ai-safety-is-rl-preview.png},
 }
 
-@article{lee2026aligning,
+@article{lee2026aligningspigm,
   title={Aligning Few-Step Generative Model via Amortizing Sample-Based Variational Inference},
   author={Lee*, Jaewoo and Kang*, Hyeongyu and Kim, Dohyun and Sim, Kyuil and Shin, Woocheol and Kim, Minsu and Yun, Taeyoung and Lee, Jeongjae and Choi, Sanghyeok and Lee, Tabitha Edith and Ye, Jong Chul and Park, Jinkyoo},
   annotation={*Equal contribution.},
@@ -42,7 +70,7 @@
   html={https://openreview.net/forum?id=5CNn617yWW},
   pdf={https://openreview.net/pdf?id=5CNn617yWW},
   website={https://icml.cc/virtual/2026/74385},
-  preview={fav-aligning-generative-models-preview.png},
+  preview={fav-aligning-generative-models-spigm-preview.png},
 }
 
 @article{lee2025exploration,
