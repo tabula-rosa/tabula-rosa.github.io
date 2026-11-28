@@ -31,9 +31,10 @@ My research is graciously supported by the [IVADO Postdoctoral Research Funding 
 ##### Research Focus
 
 My research seeks to imbue robots and embodied AI agents with the capability of **_learning what to learn:_** understanding and utilizing the principles, organization, and objects that govern learning.
-My research goal is to create robots that can *safely* close their own learning loop in order to empower humanity within our open world.
+My research goal is to create robots that can _safely_ close their own learning loop in order to empower humanity within our open world.
 
 To realize this vision, my work advances **_embodied intelligence_** through four key pillars:
+
 1. **Causal Embodied Intelligence:** Identifying and leveraging the causal structure that underlies data. Investigating the implications of causality for foundation models and the emergence of causal understanding.
 2. **Automatic Curriculum Learning and Goal-Conditioned RL:** Intelligent sequencing of learning through autocurricula and goal-setting for reinforcement learning agents.
 3. **Generative Simulation and World Models:** Greater physical understanding and steerable data generation for generative and neural simulation, including for sim-to-real transfer.
