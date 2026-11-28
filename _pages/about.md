@@ -8,10 +8,7 @@ profile:
   align: right
   image: tabitha_edith_lee.png
   image_circular: true # crops the image to make it circular
-  more_info: # >
-    # <p>555 your office number</p>
-    # <p>123 your address street</p>
-    # <p>Your City, State 12345</p>
+  more_info:
 
 selected_papers: true # false # true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -32,18 +29,20 @@ I am grateful to be advised by [Prof. Glen Berseth](https://neo-x.github.io/) as
 My research is graciously supported by the [IVADO Postdoctoral Research Funding Program](https://ivado.ca/en/2025/05/20/ivado-announces-the-recipients-of-its-2025-postdoctoral-research-funding-program/).
 
 ##### Research Focus
-My research seeks to imbue robots and embodied AI agents with the capability of ***learning what to learn:*** understanding and utilizing the principles, organization, and objects that govern learning.
+
+My research seeks to imbue robots and embodied AI agents with the capability of **_learning what to learn:_** understanding and utilizing the principles, organization, and objects that govern learning.
 My research goal is to create robots that can *safely* close their own learning loop in order to empower humanity within our open world.
 
-To realize this vision, my work advances ***embodied intelligence*** through four key pillars:
+To realize this vision, my work advances **_embodied intelligence_** through four key pillars:
 1. **Causal Embodied Intelligence:** Identifying and leveraging the causal structure that underlies data. Investigating the implications of causality for foundation models and the emergence of causal understanding.
 2. **Automatic Curriculum Learning and Goal-Conditioned RL:** Intelligent sequencing of learning through autocurricula and goal-setting for reinforcement learning agents.
 3. **Generative Simulation and World Models:** Greater physical understanding and steerable data generation for generative and neural simulation, including for sim-to-real transfer.
 4. **Safety:** Bounded agency and avoiding harm in control, inference, and learning for robots, AI agents, and generative models.
 
-All four pillars uphold learning what to learn. Causality tells us *what is important,* curricula determine *when to learn it,* generative simulation provides *the engine to imagine it,* and safety ensures *it benefits humanity.*
+All four pillars uphold learning what to learn. Causality tells us _what is important,_ curricula determine _when to learn it,_ generative simulation provides _the engine to imagine it,_ and safety ensures _it benefits humanity._
 
 ##### About Me
+
 Previously, I completed my Ph.D. in Robotics at the [Robotics Institute](https://www.ri.cmu.edu) at [Carnegie Mellon University](http://www.cmu.edu), where I was a member of the [Intelligent Autonomous Manipulation](https://labs.ri.cmu.edu/iam/) group led by [Prof. Oliver Kroemer](https://www.ri.cmu.edu/ri-faculty/oliver-kroemer/).
 During my Ph.D., my [thesis](https://www.ri.cmu.edu/publications/causal-robot-learning-for-manipulation/) focused on causal robot learning for manipulation. Specifically, I investigated the interplay between robot perception and control through the lens of causality to learn and leverage the causal structure of manipulation tasks. To this end, my research built toward a causal robot learning system that empowers lifelong autonomous manipulation in challenging, open-world settings, such as homes, hospitals, and restaurants.
 
